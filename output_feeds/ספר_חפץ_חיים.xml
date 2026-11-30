@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ספר חפץ חיים</title>
-    <pubDate>Sun, 29 Nov 2026 10:54:19 +0000</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 10:54:19 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 12:07:18 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:07:18 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>ספר חפץ חיים שיעור #142 - פתיחה חלק פ"ח - לאוין ט"ז ח"ז</title>
+      <itunes:title>ספר חפץ חיים שיעור #142 - פתיחה חלק פ"ח - לאוין ט"ז ח"ז</itunes:title>
+      <pubDate>Mon, 30 Nov 2026 11:16:00 +0000</pubDate>
+      <guid isPermaLink="false">c06f9590-44e3-4a78-be2b-4f296c2d9c2f</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--142-1</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/____142_-____-___.mp3?dest-id=468609" length="9787465" type="audio/mpeg" />
+      <itunes:duration>10:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/a/1/2/4a129ea97710c88da04421dee9605cbd/____142_-____-___.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43935924</ns1:item-id>
+      <ns1:last-updated>2026-11-30T11:18:33Z</ns1:last-updated>
+    </item>
     <item>
       <title>ספר חפץ חיים שיעור #141 - פתיחה חלק פ"ז - לאוין ט"ז ח"ו</title>
       <itunes:title>ספר חפץ חיים שיעור #141 - פתיחה חלק פ"ז - לאוין ט"ז ח"ו</itunes:title>

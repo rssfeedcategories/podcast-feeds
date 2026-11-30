@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - הבינני בהלכה</title>
-    <pubDate>Sun, 29 Nov 2026 10:54:19 +0000</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 10:54:19 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 12:07:18 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:07:18 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>הבינני בהלכה #1124 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג' ח"ב, ד' הקדמה</title>
+      <itunes:title>הבינני בהלכה #1124 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג' ח"ב, ד' הקדמה</itunes:title>
+      <pubDate>Mon, 30 Nov 2026 11:56:00 +0000</pubDate>
+      <guid isPermaLink="false">831d97ca-367e-47fc-b31b-0a87326b9f14</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--1124</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__1124_-____________.mp3?dest-id=468609" length="10126747" type="audio/mpeg" />
+      <itunes:duration>16:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/2/0/7/8/2078483c2037cbd5a04421dee9605cbd/__1124_-____________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43936099</ns1:item-id>
+      <ns1:last-updated>2026-11-30T11:57:27Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>הבינני בהלכה #1123 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג'</title>
+      <itunes:title>הבינני בהלכה #1123 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג'</itunes:title>
+      <pubDate>Sun, 29 Nov 2026 11:19:00 +0000</pubDate>
+      <guid isPermaLink="false">a0165c2d-7a8c-4b4f-9461-85106af33056</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--1123</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__1123_-_________.mp3?dest-id=468609" length="9371808" type="audio/mpeg" />
+      <itunes:duration>15:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/8/3/0/0/830030545b743a2aa04421dee9605cbd/__1123_-_________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43926324</ns1:item-id>
+      <ns1:last-updated>2026-11-29T11:21:16Z</ns1:last-updated>
+    </item>
     <item>
       <title>הבינני בהלכה #1122 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ב' ח"ג</title>
       <itunes:title>הבינני בהלכה #1122 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ב' ח"ג</itunes:title>
