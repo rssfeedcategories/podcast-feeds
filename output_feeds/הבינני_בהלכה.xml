@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - הבינני בהלכה</title>
-    <pubDate>Mon, 30 Nov 2026 12:07:18 +0000</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 12:07:18 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 14:58:32 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:58:32 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -34,6 +34,24 @@
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
     <item>
+      <title>הבינני בהלכה #1125 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ד'</title>
+      <itunes:title>הבינני בהלכה #1125 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ד'</itunes:title>
+      <pubDate>Tue, 01 Dec 2026 14:51:00 +0000</pubDate>
+      <guid isPermaLink="false">ce37e892-1caa-4e6c-b1c0-99ea32907947</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--1125</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__1125_-_________.mp3?dest-id=468609" length="7866633" type="audio/mpeg" />
+      <itunes:duration>13:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/d/0/9/d/d09d76e312e166fb5f2e77a3093c12a1/__1125_-_________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43951684</ns1:item-id>
+      <ns1:last-updated>2026-12-01T14:51:41Z</ns1:last-updated>
+    </item>
+    <item>
       <title>הבינני בהלכה #1124 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג' ח"ב, ד' הקדמה</title>
       <itunes:title>הבינני בהלכה #1124 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג' ח"ב, ד' הקדמה</itunes:title>
       <pubDate>Mon, 30 Nov 2026 11:56:00 +0000</pubDate>
@@ -49,7 +67,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43936099</ns1:item-id>
-      <ns1:last-updated>2026-11-30T11:57:27Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1123 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ג'</title>
@@ -67,7 +85,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43926324</ns1:item-id>
-      <ns1:last-updated>2026-11-29T11:21:16Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1122 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ב' ח"ג</title>
@@ -85,7 +103,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43887019</ns1:item-id>
-      <ns1:last-updated>2026-11-25T10:52:32Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1121 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ב' ח"ב</title>
@@ -103,7 +121,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43874569</ns1:item-id>
-      <ns1:last-updated>2026-11-24T09:28:28Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1120 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ב' ח"א</title>
@@ -121,7 +139,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43860324</ns1:item-id>
-      <ns1:last-updated>2026-11-23T09:32:04Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1119 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"י</title>
@@ -139,7 +157,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43851819</ns1:item-id>
-      <ns1:last-updated>2026-11-22T09:34:52Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1118 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ט</title>
@@ -157,7 +175,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43817559</ns1:item-id>
-      <ns1:last-updated>2026-11-19T09:19:24Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1117 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ח</title>
@@ -175,7 +193,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43796589</ns1:item-id>
-      <ns1:last-updated>2026-11-18T10:44:46Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1116 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ז</title>
@@ -191,7 +209,7 @@
       <itunes:keywords />
       <itunes:episodeType>full</itunes:episodeType>
       <ns1:item-id>43782814</ns1:item-id>
-      <ns1:last-updated>2026-11-17T09:41:55Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1115 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ו</title>
@@ -209,7 +227,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43770079</ns1:item-id>
-      <ns1:last-updated>2026-11-16T09:11:49Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1114 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ה</title>
@@ -227,7 +245,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43761919</ns1:item-id>
-      <ns1:last-updated>2026-11-15T09:41:25Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1113 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ד</title>
@@ -245,7 +263,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43736419</ns1:item-id>
-      <ns1:last-updated>2026-11-12T09:42:01Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1112 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ג</title>
@@ -263,7 +281,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43724029</ns1:item-id>
-      <ns1:last-updated>2026-11-11T10:53:00Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1111 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"ב</title>
@@ -281,7 +299,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43709934</ns1:item-id>
-      <ns1:last-updated>2026-11-10T10:48:54Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1110 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף א' ח"א</title>
@@ -299,7 +317,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43693324</ns1:item-id>
-      <ns1:last-updated>2026-11-09T15:08:10Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1109 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף י'</title>
@@ -317,7 +335,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43680419</ns1:item-id>
-      <ns1:last-updated>2026-11-08T10:58:02Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1108 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ט'</title>
@@ -335,7 +353,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43650214</ns1:item-id>
-      <ns1:last-updated>2026-11-05T09:34:17Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1107 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ח'</title>
@@ -353,7 +371,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43630069</ns1:item-id>
-      <ns1:last-updated>2026-11-04T10:58:36Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1106 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ז'</title>
@@ -371,7 +389,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43617129</ns1:item-id>
-      <ns1:last-updated>2026-11-03T11:14:34Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1105 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ו'</title>
@@ -389,7 +407,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43598159</ns1:item-id>
-      <ns1:last-updated>2026-11-02T09:17:59Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1104 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ה'</title>
@@ -407,7 +425,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43581549</ns1:item-id>
-      <ns1:last-updated>2026-11-01T10:42:51Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>הבינני בהלכה #1103 - סימן שי"ב, הנצרך לנקביו במה מקנח בשבת, סעיף ד'</title>

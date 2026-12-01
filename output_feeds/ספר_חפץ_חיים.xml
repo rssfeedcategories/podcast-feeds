@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ספר חפץ חיים</title>
-    <pubDate>Mon, 30 Nov 2026 12:07:18 +0000</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 12:07:18 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 14:58:32 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:58:32 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -34,6 +34,24 @@
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
     <item>
+      <title>ספר חפץ חיים שיעור #143 - פתיחה חלק פ"ט - לאוין ט"ז ח"ח</title>
+      <itunes:title>ספר חפץ חיים שיעור #143 - פתיחה חלק פ"ט - לאוין ט"ז ח"ח</itunes:title>
+      <pubDate>Tue, 01 Dec 2026 14:52:00 +0000</pubDate>
+      <guid isPermaLink="false">f503e098-5d91-4102-8f0e-b71cbf2e6d03</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--143-1</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/____143_-____-___.mp3?dest-id=468609" length="6828314" type="audio/mpeg" />
+      <itunes:duration>06:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/b/4/5/5/b4556c853c3c14545f2e77a3093c12a1/____143_-____-___.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43951694</ns1:item-id>
+      <ns1:last-updated>2026-12-01T14:52:53Z</ns1:last-updated>
+    </item>
+    <item>
       <title>ספר חפץ חיים שיעור #142 - פתיחה חלק פ"ח - לאוין ט"ז ח"ז</title>
       <itunes:title>ספר חפץ חיים שיעור #142 - פתיחה חלק פ"ח - לאוין ט"ז ח"ז</itunes:title>
       <pubDate>Mon, 30 Nov 2026 11:16:00 +0000</pubDate>
@@ -49,7 +67,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43935924</ns1:item-id>
-      <ns1:last-updated>2026-11-30T11:18:33Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #141 - פתיחה חלק פ"ז - לאוין ט"ז ח"ו</title>
@@ -67,7 +85,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43924914</ns1:item-id>
-      <ns1:last-updated>2026-11-29T09:36:48Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #140 - פתיחה חלק פ"ו - לאוין ט"ז ח"ה</title>
@@ -85,7 +103,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43901679</ns1:item-id>
-      <ns1:last-updated>2026-11-26T18:59:12Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #138 - פתיחה חלק פ"ד - לאוין ט"ז ח"ג</title>
@@ -103,7 +121,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43874514</ns1:item-id>
-      <ns1:last-updated>2026-11-24T09:19:02Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #137 - פתיחה חלק פ"ג - לאוין ט"ז ח"ב</title>
@@ -121,7 +139,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43860284</ns1:item-id>
-      <ns1:last-updated>2026-11-23T09:26:19Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #136 - פתיחה חלק פ"ב - לאוין ט"ז</title>
@@ -139,7 +157,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43851804</ns1:item-id>
-      <ns1:last-updated>2026-11-22T09:24:12Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #135 - פתיחה חלק פ"א - לאוין ט"ו ח"ג</title>
@@ -157,7 +175,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43817539</ns1:item-id>
-      <ns1:last-updated>2026-11-19T09:15:45Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #134 - פתיחה חלק פ' - לאוין ט"ו ח"ב</title>
@@ -175,7 +193,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43796419</ns1:item-id>
-      <ns1:last-updated>2026-11-18T09:40:09Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #133 - פתיחה חלק ע"ט - לאוין ט"ו</title>
@@ -193,7 +211,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43782764</ns1:item-id>
-      <ns1:last-updated>2026-11-17T09:30:08Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #132 - פתיחה חלק ע"ח - לאוין י"ד ח"ג</title>
@@ -211,7 +229,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43770044</ns1:item-id>
-      <ns1:last-updated>2026-11-16T09:06:50Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #131 - פתיחה חלק ע"ו - לאוין י"ד ח"ב</title>
@@ -229,7 +247,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43761874</ns1:item-id>
-      <ns1:last-updated>2026-11-15T09:26:39Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #130 - פתיחה חלק ע"ו - לאוין י"ד</title>
@@ -247,7 +265,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43736314</ns1:item-id>
-      <ns1:last-updated>2026-11-12T09:17:05Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #129 - פתיחה חלק ע"ה - לאוין י"ג ח"ג</title>
@@ -265,7 +283,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43723729</ns1:item-id>
-      <ns1:last-updated>2026-11-11T09:41:08Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #128 - פתיחה חלק ע"ד - לאוין י"ג ח"ב</title>
@@ -283,7 +301,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43709699</ns1:item-id>
-      <ns1:last-updated>2026-11-10T09:52:32Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #127 - פתיחה חלק ע"ג - לאוין י"ג</title>
@@ -301,7 +319,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43693179</ns1:item-id>
-      <ns1:last-updated>2026-11-09T14:57:24Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #126 - פתיחה חלק ע"ב - לאוין י"ב ח"ג</title>
@@ -319,7 +337,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43680404</ns1:item-id>
-      <ns1:last-updated>2026-11-08T10:50:27Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #125 - פתיחה חלק ע"א - לאוין י"ב ח"ב</title>
@@ -337,7 +355,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43650204</ns1:item-id>
-      <ns1:last-updated>2026-11-05T09:29:23Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #124 - פתיחה חלק ע' - לאוין י"ב</title>
@@ -355,7 +373,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43629669</ns1:item-id>
-      <ns1:last-updated>2026-11-04T09:26:30Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #123 - פתיחה חלק ס"ט - לאוין י"א</title>
@@ -373,7 +391,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43616279</ns1:item-id>
-      <ns1:last-updated>2026-11-03T09:47:13Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #122 - פתיחה חלק ס"ח - לאוין י'</title>
@@ -391,7 +409,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43598069</ns1:item-id>
-      <ns1:last-updated>2026-11-02T09:01:04Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #121 - פתיחה חלק ס"ז - לאוין ח' ט' ח"ה</title>
@@ -409,7 +427,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>הרב שמעון שפיצר</itunes:author>
       <ns1:item-id>43581514</ns1:item-id>
-      <ns1:last-updated>2026-11-01T10:34:04Z</ns1:last-updated>
+      <ns1:last-updated>2026-12-01T00:01:06Z</ns1:last-updated>
     </item>
     <item>
       <title>ספר חפץ חיים שיעור #120 - פתיחה חלק ס"ו - לאוין ח' ט' ח"ד</title>
