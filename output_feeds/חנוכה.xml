@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חנוכה</title>
-    <pubDate>Tue, 01 Dec 2026 14:58:32 +0000</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 14:58:32 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 11:00:30 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:00:30 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חנוכה - עבודת הלילה לפי הסדר - חלק א'</title>
+      <itunes:title>חנוכה - עבודת הלילה לפי הסדר - חלק א'</itunes:title>
+      <pubDate>Wed, 02 Dec 2026 10:22:00 +0000</pubDate>
+      <guid isPermaLink="false">f100bc99-e936-420f-80dd-c585c1d150d9</guid>
+      <link>https://lomdotchasidut.libsyn.com/pi4ehlnpe97r</link>
+      <description>&lt;p&gt;יום ד' פרשת וישב תשפ"ז&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ד' פרשת וישב תשפ"ז&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-__-_______322.mp3?dest-id=468609" length="15206061" type="audio/mpeg" />
+      <itunes:duration>50:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/7/d/0/a/7d0a3ec8489b9f0d5f2e77a3093c12a1/_____-__-_______322.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>43966169</ns1:item-id>
+      <ns1:last-updated>2026-12-02T10:36:38Z</ns1:last-updated>
+    </item>
     <item>
       <title>חנוכה - מהו תכלית האדם בעולמו? (קליפת יון וחשמונאים)</title>
       <itunes:title>חנוכה - מהו תכלית האדם בעולמו? (קליפת יון וחשמונאים)</itunes:title>
