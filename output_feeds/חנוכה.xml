@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חנוכה</title>
-    <pubDate>Sun, 06 Dec 2026 11:09:21 +0000</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 11:09:21 +0000</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 11:17:39 +0000</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:17:39 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חנוכה - הודאה עם ביטול והתחדשות</title>
+      <itunes:title>חנוכה - הודאה עם ביטול והתחדשות</itunes:title>
+      <pubDate>Sun, 06 Dec 2026 10:32:00 +0000</pubDate>
+      <guid isPermaLink="false">75743053-7018-4375-9193-e71321383f90</guid>
+      <link>https://lomdotchasidut.libsyn.com/oy8kwb74xi19</link>
+      <description>&lt;p&gt;יום א' פרשת מקץ תשפ"ז&lt;/p&gt; &lt;p&gt;נדבת לע"נ&lt;br /&gt; האה"ח &lt;strong&gt;הענא&lt;/strong&gt; ב"ר &lt;strong&gt;העניך&lt;/strong&gt; ע"ה&lt;br /&gt; לא השאירה אחריה זש"ק&lt;/p&gt; &lt;p&gt;נדבת הר"ר &lt;strong&gt;מענדל סאנדער&lt;/strong&gt; הי"ו&lt;br /&gt; לרגל שמחת הבר מצוה לבנו הב' &lt;strong&gt;ישראל דוד&lt;/strong&gt; ני"ו&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום א' פרשת מקץ תשפ"ז&lt;/p&gt; &lt;p&gt;נדבת לע"נ האה"ח הענא ב"ר העניך ע"ה לא השאירה אחריה זש"ק&lt;/p&gt; &lt;p&gt;נדבת הר"ר מענדל סאנדער הי"ו לרגל שמחת הבר מצוה לבנו הב' ישראל דוד ני"ו&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-__-_____3359.mp3?dest-id=468609" length="15456115" type="audio/mpeg" />
+      <itunes:duration>51:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/a/1/3/7/a1370c089b2be43ea04421dee9605cbd/_____-__-_____3359.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44007554</ns1:item-id>
+      <ns1:last-updated>2026-12-06T10:37:31Z</ns1:last-updated>
+    </item>
     <item>
       <title>חנוכה - עבודת הלילה לפי הסדר - חלק ב' - הכנה להדלקה , הדלקה, השמחה אחר ההדלקה</title>
       <itunes:title>חנוכה - עבודת הלילה לפי הסדר - חלק ב' - הכנה להדלקה , הדלקה, השמחה אחר ההדלקה</itunes:title>
