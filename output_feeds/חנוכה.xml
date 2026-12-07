@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חנוכה</title>
-    <pubDate>Sun, 06 Dec 2026 11:17:39 +0000</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 11:17:39 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 11:09:29 +0000</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:09:29 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חנוכה - הקושי במסיבות חנוכה ופתרונות לזה, ובענין דיבור</title>
+      <itunes:title>חנוכה - הקושי במסיבות חנוכה ופתרונות לזה, ובענין דיבור</itunes:title>
+      <pubDate>Mon, 07 Dec 2026 10:57:00 +0000</pubDate>
+      <guid isPermaLink="false">369f3b08-b043-46d5-8369-f0208742223a</guid>
+      <link>https://lomdotchasidut.libsyn.com/9bp1o0x6tt1k</link>
+      <description>&lt;p&gt;יום ב' פרשת מקץ תשפ"ז - נר ג' דחנוכה&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ב' פרשת מקץ תשפ"ז - נר ג' דחנוכה&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-__-________6577.mp3?dest-id=468609" length="20635190" type="audio/mpeg" />
+      <itunes:duration>57:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/b/6/6/8/b668a5c9a40997365f2e77a3093c12a1/_____-__-________6577.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44015749</ns1:item-id>
+      <ns1:last-updated>2026-12-07T11:00:01Z</ns1:last-updated>
+    </item>
     <item>
       <title>חנוכה - הודאה עם ביטול והתחדשות</title>
       <itunes:title>חנוכה - הודאה עם ביטול והתחדשות</itunes:title>
