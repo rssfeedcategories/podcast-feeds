@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Tue, 08 Dec 2026 10:50:48 +0000</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 10:50:48 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 11:21:27 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:21:27 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים - הקדמה חלק ט'</title>
+      <itunes:title>תהילים - הקדמה חלק ט'</itunes:title>
+      <pubDate>Wed, 09 Dec 2026 09:26:00 +0000</pubDate>
+      <guid isPermaLink="false">bc2b56db-7648-4b47-8bb1-2c78de315594</guid>
+      <link>https://lomdotchasidut.libsyn.com/1os1t0q3m3qo</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/009_-___.mp3?dest-id=468609" length="10832705" type="audio/mpeg" />
+      <itunes:duration>11:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/0/1/f/5/01f5c9a99eb0a6dee55e3c100dce7605/009_-___.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44048982</ns1:item-id>
+      <ns1:last-updated>2026-12-09T09:27:29Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים - הקדמה חלק ח'</title>
       <itunes:title>תהילים - הקדמה חלק ח'</itunes:title>

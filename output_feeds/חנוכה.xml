@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חנוכה</title>
-    <pubDate>Tue, 08 Dec 2026 10:50:48 +0000</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 10:50:48 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 11:21:27 +0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:21:27 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חנוכה - השמירה של "יושב בסתר" לבעלי ביטחון</title>
+      <itunes:title>חנוכה - השמירה של "יושב בסתר" לבעלי ביטחון</itunes:title>
+      <pubDate>Wed, 09 Dec 2026 11:09:00 +0000</pubDate>
+      <guid isPermaLink="false">45db2ed9-0bc1-4e62-9acb-cfdd4c8b2a90</guid>
+      <link>https://lomdotchasidut.libsyn.com/8zcodhapmpiu</link>
+      <description>&lt;p&gt;יום ד' פרשת מקץ תשפ"ז - נר ה' דחנוכה&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ד' פרשת מקץ תשפ"ז - נר ה' דחנוכה&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-_______3223.mp3?dest-id=468609" length="14943546" type="audio/mpeg" />
+      <itunes:duration>49:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/3/d/0/8/3d080aa112d88ab527a2322813b393ee/_____-_______3223.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44049547</ns1:item-id>
+      <ns1:last-updated>2026-12-09T11:13:46Z</ns1:last-updated>
+    </item>
     <item>
       <title>חנוכה - הקושי במסיבות חנוכה ופתרונות לזה, ובענין דיבור</title>
       <itunes:title>חנוכה - הקושי במסיבות חנוכה ופתרונות לזה, ובענין דיבור</itunes:title>
