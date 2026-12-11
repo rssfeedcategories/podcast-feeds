@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ליל שישי</title>
-    <pubDate>Thu, 10 Dec 2026 11:40:12 +0000</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 11:40:12 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 23:28:19 +0000</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:28:19 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,60 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>זאת חנוכה הוא בחינה של שמיני עצרת</title>
+      <itunes:title>זאת חנוכה הוא בחינה של שמיני עצרת</itunes:title>
+      <pubDate>Thu, 10 Dec 2026 23:17:00 +0000</pubDate>
+      <guid isPermaLink="false">812f8858-c321-45c4-bb24-da0c5d83e89c</guid>
+      <link>https://lomdotchasidut.libsyn.com/ht5ad4x0difn</link>
+      <description>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - חלק ג&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - חלק ג&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-________414.mp3?dest-id=468609" length="5493570" type="audio/mpeg" />
+      <itunes:duration>18:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/8/c/8/e/8c8e595bc1ed7987e55e3c100dce7605/_______-________414.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44068652</ns1:item-id>
+      <ns1:last-updated>2026-12-10T23:18:18Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>להודות להשי"ת על כל התקדמות ברוחניות</title>
+      <itunes:title>להודות להשי"ת על כל התקדמות ברוחניות</itunes:title>
+      <pubDate>Thu, 10 Dec 2026 23:12:00 +0000</pubDate>
+      <guid isPermaLink="false">612177d5-74f4-4a11-a78f-7f5d2aba6506</guid>
+      <link>https://lomdotchasidut.libsyn.com/fdp1q5oj2zbr</link>
+      <description>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - חלק ב&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - חלק ב&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-_______313.mp3?dest-id=468609" length="9856019" type="audio/mpeg" />
+      <itunes:duration>32:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/d/0/c/0/d0c0fe2ef66ae2d927a2322813b393ee/_______-_______313.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44068612</ns1:item-id>
+      <ns1:last-updated>2026-12-10T23:15:50Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>למטה מעשרה - להרגיש קרבת אלוקים בכל מצב</title>
+      <itunes:title>למטה מעשרה - להרגיש קרבת אלוקים בכל מצב</itunes:title>
+      <pubDate>Thu, 10 Dec 2026 23:08:00 +0000</pubDate>
+      <guid isPermaLink="false">47ae2acb-d869-4c09-98cf-4853b57c2d4a</guid>
+      <link>https://lomdotchasidut.libsyn.com/c5cb45r7cexk</link>
+      <description>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - נר ז' דחנוכה - חלק א&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת מקץ תשפ"ז - נר ז' דחנוכה - חלק א&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-___-______353.mp3?dest-id=468609" length="13288508" type="audio/mpeg" />
+      <itunes:duration>44:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/0/7/4/f/074fc6dfc70a70ab27a2322813b393ee/_______-___-______353.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44068587</ns1:item-id>
+      <ns1:last-updated>2026-12-10T23:10:40Z</ns1:last-updated>
+    </item>
     <item>
       <title>שבת חנוכה - זמן להתבונן ולהודות על ניסים וטובות פרטיים וכלליים</title>
       <itunes:title>שבת חנוכה - זמן להתבונן ולהודות על ניסים וטובות פרטיים וכלליים</itunes:title>
