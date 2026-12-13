@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - Daily Shiur - שיעור יומי</title>
-    <pubDate>Thu, 10 Dec 2026 23:28:19 +0000</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 23:28:19 +0000</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 11:01:17 +0000</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:01:17 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>כֵּלִים לאור - וִיבָרֵךְ כָּל בָּשָׂר שֵׁם קָדְשׁוֹ</title>
+      <itunes:title>כֵּלִים לאור - וִיבָרֵךְ כָּל בָּשָׂר שֵׁם קָדְשׁוֹ</itunes:title>
+      <pubDate>Sun, 13 Dec 2026 10:51:00 +0000</pubDate>
+      <guid isPermaLink="false">56d64c3d-c120-46a8-baab-acb9dfb94a03</guid>
+      <link>https://lomdotchasidut.libsyn.com/9s78bo20hwdc</link>
+      <description>&lt;p&gt;יום א' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות&lt;br /&gt; החתן &lt;strong&gt;מנחם צבי ברוך בן יודת מירוש&lt;/strong&gt;&lt;br /&gt; והכלה &lt;strong&gt;פיגא בת שרה&lt;/strong&gt;&lt;br /&gt; נדבת אבי הכלה הר"ר &lt;strong&gt;אברהם דוב פריעדמאן&lt;/strong&gt; הי"ו&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום א' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות החתן מנחם צבי ברוך בן יודת מירוש והכלה פיגא בת שרה נדבת אבי הכלה הר"ר אברהם דוב פריעדמאן הי"ו&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-___-_______8774.mp3?dest-id=468609" length="14646118" type="audio/mpeg" />
+      <itunes:duration>48:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/b/5/c/0/b5c0634cfdc1bef5e55e3c100dce7605/_____-___-_______8774.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44090497</ns1:item-id>
+      <ns1:last-updated>2026-12-13T10:55:20Z</ns1:last-updated>
+    </item>
     <item>
       <title>הרה"ק המגיד הגדול ממעזריטש זצוק"ל - מחשבות המביאות לידי דביקות</title>
       <itunes:title>הרה"ק המגיד הגדול ממעזריטש זצוק"ל - מחשבות המביאות לידי דביקות</itunes:title>
