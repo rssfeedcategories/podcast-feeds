@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חובת הלבבות</title>
-    <pubDate>Mon, 14 Dec 2026 10:41:16 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 10:41:16 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 10:54:57 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:54:57 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חובות הלבבות שער הביטחון שיעור #358 - שכר ועונש - מה מרגיש אדם שמקבל עונש?</title>
+      <itunes:title>חובות הלבבות שער הביטחון שיעור #358 - שכר ועונש - מה מרגיש אדם שמקבל עונש?</itunes:title>
+      <pubDate>Tue, 15 Dec 2026 10:34:00 +0000</pubDate>
+      <guid isPermaLink="false">a754efd8-d943-4ebd-b995-ce79e520a42c</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--358-0</link>
+      <description>&lt;p&gt;יום ג' פרשת ויגש תשפ"ז&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ג' פרשת ויגש תשפ"ז&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-______358_-___-_____.mp3?dest-id=468609" length="22627487" type="audio/mpeg" />
+      <itunes:duration>01:02:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/a/6/5/1/a6516e2f9bba0b00e55e3c100dce7605/_____-______358_-___-_____.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44117727</ns1:item-id>
+      <ns1:last-updated>2026-12-15T10:36:59Z</ns1:last-updated>
+    </item>
     <item>
       <title>חובות הלבבות שער הביטחון שיעור #357 - הקדמה לסוגיה של אמונה בשכר ועונש</title>
       <itunes:title>חובות הלבבות שער הביטחון שיעור #357 - הקדמה לסוגיה של אמונה בשכר ועונש</itunes:title>
