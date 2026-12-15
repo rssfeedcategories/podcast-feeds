@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - הבינני בהלכה</title>
-    <pubDate>Mon, 14 Dec 2026 10:41:16 +0000</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 10:41:16 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 21:46:04 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:46:04 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>הבינני בהלכה #1129 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ו' ח"ב</title>
+      <itunes:title>הבינני בהלכה #1129 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ו' ח"ב</itunes:title>
+      <pubDate>Mon, 14 Dec 2026 21:37:00 +0000</pubDate>
+      <guid isPermaLink="false">9c1cf987-614f-4335-9f4c-12273aba1b70</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--1129</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__1129_-__________.mp3?dest-id=468609" length="6321767" type="audio/mpeg" />
+      <itunes:duration>10:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/0/4/d/8/04d8dd04a8150e23e55e3c100dce7605/__1129_-__________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44110752</ns1:item-id>
+      <ns1:last-updated>2026-12-14T21:40:00Z</ns1:last-updated>
+    </item>
     <item>
       <title>הבינני בהלכה #1128 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ה' ח"ג</title>
       <itunes:title>הבינני בהלכה #1128 - סימן שי"ג, טלטול דלת וחלון והמנעול בשבת, סעיף ה' ח"ג</itunes:title>
