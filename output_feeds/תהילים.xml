@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Tue, 15 Dec 2026 10:54:57 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 10:54:57 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 11:21:58 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:21:58 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים - קפיטל א' ח"ד, כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם</title>
+      <itunes:title>תהילים - קפיטל א' ח"ד, כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם</itunes:title>
+      <pubDate>Wed, 16 Dec 2026 09:33:00 +0000</pubDate>
+      <guid isPermaLink="false">27f473ca-27a1-4653-b125-94d88903fc0b</guid>
+      <link>https://lomdotchasidut.libsyn.com/9kuzztr7w7qn</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/14__-________.mp3?dest-id=468609" length="10272640" type="audio/mpeg" />
+      <itunes:duration>10:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/d/5/6/8/d5688492b0b8420027a2322813b393ee/14__-________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44137387</ns1:item-id>
+      <ns1:last-updated>2026-12-16T09:34:34Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>תהילים - קפיטל א' ח"ג - הסוגיות של קפיטל א</title>
+      <itunes:title>תהילים - קפיטל א' ח"ג - הסוגיות של קפיטל א</itunes:title>
+      <pubDate>Wed, 16 Dec 2026 09:31:00 +0000</pubDate>
+      <guid isPermaLink="false">52195319-1085-4a79-a3dd-09404f9893a9</guid>
+      <link>https://lomdotchasidut.libsyn.com/janwewqyofh7</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/13__-____-____.mp3?dest-id=468609" length="10608679" type="audio/mpeg" />
+      <itunes:duration>10:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/1/a/a/f/1aaf1c004fa6e00027a2322813b393ee/13__-____-____.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44137382</ns1:item-id>
+      <ns1:last-updated>2026-12-16T09:34:14Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים - קפיטל א' ח"ב, כל פרשה שהיתה חביבה על דוד פתח בה באשרי</title>
       <itunes:title>תהילים - קפיטל א' ח"ב, כל פרשה שהיתה חביבה על דוד פתח בה באשרי</itunes:title>

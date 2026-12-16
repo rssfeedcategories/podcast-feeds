@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - Daily Shiur - שיעור יומי</title>
-    <pubDate>Tue, 15 Dec 2026 10:54:57 +0000</pubDate>
-    <lastBuildDate>Tue, 15 Dec 2026 10:54:57 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 11:21:58 +0000</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:21:58 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>הרה"ק משינאווא זצוק"ל - ובענין תפילה</title>
+      <itunes:title>הרה"ק משינאווא זצוק"ל - ובענין תפילה</itunes:title>
+      <pubDate>Wed, 16 Dec 2026 10:37:00 +0000</pubDate>
+      <guid isPermaLink="false">504ac439-6f86-4c44-99c7-a8226d9ef1fd</guid>
+      <link>https://lomdotchasidut.libsyn.com/8knn0dr5ss6m</link>
+      <description>&lt;p&gt;יום ד' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות&lt;br /&gt; החתן &lt;strong&gt;יעקב הילל בן נעמי בלומא&lt;/strong&gt; &lt;br /&gt; והכלה &lt;strong&gt;חוה נחמה בת חיה שרה&lt;/strong&gt;&lt;br /&gt; נדבת אבי החתן הר"ר &lt;strong&gt;שמואל הלוי ווערצבערגער&lt;/strong&gt; הי"ו&lt;br /&gt; ואבי הכלה הר"ר &lt;strong&gt;חיים יצחק טודער&lt;/strong&gt; הי"ו&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ד' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות החתן יעקב הילל בן נעמי בלומא והכלה חוה נחמה בת חיה שרה נדבת אבי החתן הר"ר שמואל הלוי ווערצבערגער הי"ו ואבי הכלה הר"ר חיים יצחק טודער הי"ו&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-____-___3288.mp3?dest-id=468609" length="15309190" type="audio/mpeg" />
+      <itunes:duration>50:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/3/8/c/a/38cab6ef58f813ca27a2322813b393ee/_____-____-___3288.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44137592</ns1:item-id>
+      <ns1:last-updated>2026-12-16T10:41:45Z</ns1:last-updated>
+    </item>
     <item>
       <title>תפילה - האומנות שבו</title>
       <itunes:title>תפילה - האומנות שבו</itunes:title>
