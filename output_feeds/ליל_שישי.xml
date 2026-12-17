@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ליל שישי</title>
-    <pubDate>Wed, 16 Dec 2026 11:21:58 +0000</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 11:21:58 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 17:31:48 +0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:31:48 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>וְאֶת יְהוּדָה שָׁלַח לְפָנָיו, להתרגל לעשות הרוחניות עיקר</title>
+      <itunes:title>וְאֶת יְהוּדָה שָׁלַח לְפָנָיו, להתרגל לעשות הרוחניות עיקר</itunes:title>
+      <pubDate>Thu, 17 Dec 2026 17:22:00 +0000</pubDate>
+      <guid isPermaLink="false">e5e7ac44-48bc-40ad-9399-6482ccf2b703</guid>
+      <link>https://lomdotchasidut.libsyn.com/aqzw9ydw8se9</link>
+      <description>&lt;p&gt;ליל שישי פרשת ויגש תשפ"ז - חלק ג&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת ויגש תשפ"ז - חלק ג&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-_________1111.mp3?dest-id=468609" length="3797308" type="audio/mpeg" />
+      <itunes:duration>12:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/8/5/0/b/850b576dd1c9e0d8e55e3c100dce7605/_______-_________1111.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44153702</ns1:item-id>
+      <ns1:last-updated>2026-12-17T17:24:09Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>אמירת הלל של השבטים עם יוסף</title>
+      <itunes:title>אמירת הלל של השבטים עם יוסף</itunes:title>
+      <pubDate>Thu, 17 Dec 2026 17:15:00 +0000</pubDate>
+      <guid isPermaLink="false">8b92ba12-5b66-4023-8f74-d96653e8c545</guid>
+      <link>https://lomdotchasidut.libsyn.com/cflo3tmuq9et</link>
+      <description>&lt;p&gt;ליל שישי פרשת ויגש תשפ"ז - חלק ב&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת ויגש תשפ"ז - חלק ב&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-_______3222.mp3?dest-id=468609" length="7174810" type="audio/mpeg" />
+      <itunes:duration>23:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/2/5/5/42551d2f643901efe55e3c100dce7605/_______-_______3222.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44153657</ns1:item-id>
+      <ns1:last-updated>2026-12-17T17:20:57Z</ns1:last-updated>
+    </item>
     <item>
       <title>זאת חנוכה הוא בחינה של שמיני עצרת</title>
       <itunes:title>זאת חנוכה הוא בחינה של שמיני עצרת</itunes:title>
