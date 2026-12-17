@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - שבת קודש</title>
-    <pubDate>Wed, 16 Dec 2026 11:21:58 +0000</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 11:21:58 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 13:01:45 +0000</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:01:45 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>שבת קודש - עצות איך להיות שמח</title>
+      <itunes:title>שבת קודש - עצות איך להיות שמח</itunes:title>
+      <pubDate>Thu, 17 Dec 2026 10:40:00 +0000</pubDate>
+      <guid isPermaLink="false">5e5797d1-21b0-4e6a-adc7-fdd74d62c13f</guid>
+      <link>https://lomdotchasidut.libsyn.com/3kuq1fl2q8mb</link>
+      <description>&lt;p&gt;יום ה' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות&lt;br /&gt; החתן &lt;strong&gt;מרדכי שניאור זלמן בן מרים&lt;/strong&gt;&lt;br /&gt; והכלה &lt;strong&gt;רייזל בת רבקה לאה&lt;/strong&gt;&lt;br /&gt; נדבת אבי החתן הר"ר &lt;strong&gt;אלעזר ישעיה כהן&lt;/strong&gt; הי"ו&lt;/p&gt; &lt;p&gt;נדבת הר"ר &lt;strong&gt;יונתן רובין&lt;/strong&gt; הי"ו&lt;br /&gt; לרגל שמחת הברית לבנו אתמול ני"ו&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ה' פרשת ויגש תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לזכות החתן מרדכי שניאור זלמן בן מרים והכלה רייזל בת רבקה לאה נדבת אבי החתן הר"ר אלעזר ישעיה כהן הי"ו&lt;/p&gt; &lt;p&gt;נדבת הר"ר יונתן רובין הי"ו לרגל שמחת הברית לבנו אתמול ני"ו&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-___-_____5486.mp3?dest-id=468609" length="15926890" type="audio/mpeg" />
+      <itunes:duration>52:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/0/a/1/e/0a1e7b957edddb5027a2322813b393ee/_____-___-_____5486.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44150072</ns1:item-id>
+      <ns1:last-updated>2026-12-17T10:43:48Z</ns1:last-updated>
+    </item>
     <item>
       <title>שבת - להתענג עם הטוב של הקב"ה</title>
       <itunes:title>שבת - להתענג עם הטוב של הקב"ה</itunes:title>
