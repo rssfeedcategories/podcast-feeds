@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Tue, 22 Dec 2026 09:37:42 +0000</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 09:37:42 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 12:12:59 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:12:59 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים - קפיטל א' ח"ח, הוספות - הג' שערים של גן עדן וגיהנם</title>
+      <itunes:title>תהילים - קפיטל א' ח"ח, הוספות - הג' שערים של גן עדן וגיהנם</itunes:title>
+      <pubDate>Tue, 22 Dec 2026 09:52:00 +0000</pubDate>
+      <guid isPermaLink="false">0967777c-035b-4b8c-8a40-f236c6fcc0a9</guid>
+      <link>https://lomdotchasidut.libsyn.com/k5rnsrwyujak</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__18_-_____-______.mp3?dest-id=468609" length="11184744" type="audio/mpeg" />
+      <itunes:duration>11:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/0/c/b/b/0cbb7334f9f8dbd0e55e3c100dce7605/__18_-_____-______.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44196592</ns1:item-id>
+      <ns1:last-updated>2026-12-22T10:00:50Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>תהילים - קפיטל א' ח"ז, הוספות - אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ... לֹא עָמָד... לֹא יָשָׁב</title>
+      <itunes:title>תהילים - קפיטל א' ח"ז, הוספות - אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ... לֹא עָמָד... לֹא יָשָׁב</itunes:title>
+      <pubDate>Tue, 22 Dec 2026 09:41:00 +0000</pubDate>
+      <guid isPermaLink="false">e95cb5d2-1a04-4f7d-a114-7d17b91ed191</guid>
+      <link>https://lomdotchasidut.libsyn.com/lwec5kswnwtq</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__17_-_____-_____...__...__.mp3?dest-id=468609" length="9496516" type="audio/mpeg" />
+      <itunes:duration>09:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/f/2/c/a/f2ca36b9cd94f37927a2322813b393ee/__17_-_____-_____...__...__.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44196542</ns1:item-id>
+      <ns1:last-updated>2026-12-22T09:47:25Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים - קפיטל א' ח"ו, הוספות - אַשְׁרֵי הָאִישׁ</title>
       <itunes:title>תהילים - קפיטל א' ח"ו, הוספות - אַשְׁרֵי הָאִישׁ</itunes:title>
