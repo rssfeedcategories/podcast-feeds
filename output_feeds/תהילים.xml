@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Tue, 22 Dec 2026 12:12:59 +0000</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 12:12:59 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 10:59:32 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:59:32 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים שיעור #19 - קפיטל א' ח"ט, הוספות - וְהָיָה כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ</title>
+      <itunes:title>תהילים שיעור #19 - קפיטל א' ח"ט, הוספות - וְהָיָה כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ</itunes:title>
+      <pubDate>Wed, 23 Dec 2026 09:41:00 +0000</pubDate>
+      <guid isPermaLink="false">743d16af-9495-4b93-9df0-a3d29e0beeec</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--19-5</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__19_-_____-__________.mp3?dest-id=468609" length="11864693" type="audio/mpeg" />
+      <itunes:duration>12:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/f/8/2/b/f82bde04314ae4f9e55e3c100dce7605/__19_-_____-__________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44207532</ns1:item-id>
+      <ns1:last-updated>2026-12-23T09:52:16Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים - קפיטל א' ח"ח, הוספות - הג' שערים של גן עדן וגיהנם</title>
       <itunes:title>תהילים - קפיטל א' ח"ח, הוספות - הג' שערים של גן עדן וגיהנם</itunes:title>

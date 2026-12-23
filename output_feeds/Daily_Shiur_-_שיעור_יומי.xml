@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - Daily Shiur - שיעור יומי</title>
-    <pubDate>Tue, 22 Dec 2026 12:12:59 +0000</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 12:12:59 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 10:59:32 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:59:32 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>ב' סוגי נסיונות, ואיפה להתחיל?!</title>
+      <itunes:title>ב' סוגי נסיונות, ואיפה להתחיל?!</itunes:title>
+      <pubDate>Wed, 23 Dec 2026 10:33:00 +0000</pubDate>
+      <guid isPermaLink="false">4ce61c5e-f567-4c65-8617-851db3e07d73</guid>
+      <link>https://lomdotchasidut.libsyn.com/6nwu57iivvwh</link>
+      <description>&lt;p&gt;יום ד' פרשת ויחי תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לע"נ&lt;br /&gt; האה"ח &lt;strong&gt;חנה מלכה&lt;/strong&gt; ב"ר &lt;strong&gt;הלל&lt;/strong&gt; ע"ה&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ד' פרשת ויחי תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לע"נ האה"ח חנה מלכה ב"ר הלל ע"ה&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-______2121.mp3?dest-id=468609" length="16550509" type="audio/mpeg" />
+      <itunes:duration>45:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/0/a/a/40aa92f13258c7dee55e3c100dce7605/_____-______2121.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44207647</ns1:item-id>
+      <ns1:last-updated>2026-12-23T10:35:54Z</ns1:last-updated>
+    </item>
     <item>
       <title>תפילה - ההרגשה של נברא</title>
       <itunes:title>תפילה - ההרגשה של נברא</itunes:title>
