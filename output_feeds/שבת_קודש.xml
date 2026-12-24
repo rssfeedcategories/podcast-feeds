@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - שבת קודש</title>
-    <pubDate>Wed, 23 Dec 2026 17:00:18 +0000</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:18 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 11:28:10 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:28:10 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>שבת קודש - איך לסדר המחשבות שיכין עצמו ל"נשמת"</title>
+      <itunes:title>שבת קודש - איך לסדר המחשבות שיכין עצמו ל"נשמת"</itunes:title>
+      <pubDate>Thu, 24 Dec 2026 11:19:00 +0000</pubDate>
+      <guid isPermaLink="false">785fb250-9db5-4b31-a7a9-e8a837c0cd42</guid>
+      <link>https://lomdotchasidut.libsyn.com/c2qppy9h9g3b</link>
+      <description>&lt;p&gt;יום ה' פרשת ויחי תשפ"ז&lt;/p&gt; &lt;p&gt;נדבת הר"ר &lt;strong&gt;שמואל וואלדמאן&lt;/strong&gt; הי"ו&lt;br /&gt; לזכות החתן אריאל שיחי', והכלה מרים שתחי'&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ה' פרשת ויחי תשפ"ז&lt;/p&gt; &lt;p&gt;נדבת הר"ר שמואל וואלדמאן הי"ו לזכות החתן אריאל שיחי', והכלה מרים שתחי'&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-___-_______32222.mp3?dest-id=468609" length="15519631" type="audio/mpeg" />
+      <itunes:duration>51:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/e/7/7/4e777baf01c2fc84e55e3c100dce7605/_____-___-_______32222.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44218367</ns1:item-id>
+      <ns1:last-updated>2026-12-24T11:22:17Z</ns1:last-updated>
+    </item>
     <item>
       <title>שבת קודש - עצות איך להיות שמח</title>
       <itunes:title>שבת קודש - עצות איך להיות שמח</itunes:title>

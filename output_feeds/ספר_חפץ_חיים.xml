@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ספר חפץ חיים</title>
-    <pubDate>Wed, 23 Dec 2026 17:00:18 +0000</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:18 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 11:28:10 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:28:10 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>ספר חפץ חיים שיעור #159 - פתיחה חלק ק"ה - עשין ג' ח"ג</title>
+      <itunes:title>ספר חפץ חיים שיעור #159 - פתיחה חלק ק"ה - עשין ג' ח"ג</itunes:title>
+      <pubDate>Thu, 24 Dec 2026 10:33:00 +0000</pubDate>
+      <guid isPermaLink="false">88a8ea14-485d-4e86-98a4-5c84ff4da483</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--159-2</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/____159_-____-___.mp3?dest-id=468609" length="5711576" type="audio/mpeg" />
+      <itunes:duration>06:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/6/2/0/0/620044c84a60ba9c27a2322813b393ee/____159_-____-___.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44217277</ns1:item-id>
+      <ns1:last-updated>2026-12-24T10:34:44Z</ns1:last-updated>
+    </item>
     <item>
       <title>ספר חפץ חיים שיעור #158 - פתיחה חלק ק"ד - עשין ג' ח"ב</title>
       <itunes:title>ספר חפץ חיים שיעור #158 - פתיחה חלק ק"ד - עשין ג' ח"ב</itunes:title>
