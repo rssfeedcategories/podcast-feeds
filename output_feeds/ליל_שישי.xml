@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ליל שישי</title>
-    <pubDate>Wed, 23 Dec 2026 17:00:18 +0000</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:18 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 21:53:30 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:53:30 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>'מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ' להודות לה' גם כאשר לא רואים את הטוב</title>
+      <itunes:title>'מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ' להודות לה' גם כאשר לא רואים את הטוב</itunes:title>
+      <pubDate>Thu, 24 Dec 2026 21:43:00 +0000</pubDate>
+      <guid isPermaLink="false">5ae45aaa-0dcc-43c5-911e-eed4defc6ec2</guid>
+      <link>https://lomdotchasidut.libsyn.com/kit0c16ttnlb</link>
+      <description>&lt;p&gt;ליל שישי פרשת ויחי תשפ"ז - חלק ג&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת ויחי תשפ"ז - חלק ג&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-____________7777.mp3?dest-id=468609" length="4234178" type="audio/mpeg" />
+      <itunes:duration>11:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/9/b/8/f/9b8fa156beff585227a2322813b393ee/_______-____________7777.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44223312</ns1:item-id>
+      <ns1:last-updated>2026-12-24T21:45:10Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>'שִׂכֵּל אֶת יָדָיו' להתאמץ שלא לפגוע בשני ולראות את מעלותיו</title>
+      <itunes:title>'שִׂכֵּל אֶת יָדָיו' להתאמץ שלא לפגוע בשני ולראות את מעלותיו</itunes:title>
+      <pubDate>Thu, 24 Dec 2026 21:41:00 +0000</pubDate>
+      <guid isPermaLink="false">df20d6dd-21e4-4320-ab41-e434cd3dc45b</guid>
+      <link>https://lomdotchasidut.libsyn.com/7fvsxcyewule</link>
+      <description>&lt;p&gt;ליל שישי פרשת ויחי תשפ"ז - חלק ב&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת ויחי תשפ"ז - חלק ב&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-___________2444.mp3?dest-id=468609" length="11152134" type="audio/mpeg" />
+      <itunes:duration>30:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/d/3/f/c/d3fc19577ea61fa427a2322813b393ee/_______-___________2444.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44223282</ns1:item-id>
+      <ns1:last-updated>2026-12-24T21:42:18Z</ns1:last-updated>
+    </item>
     <item>
       <title>וְאֶת יְהוּדָה שָׁלַח לְפָנָיו, להתרגל לעשות הרוחניות עיקר</title>
       <itunes:title>וְאֶת יְהוּדָה שָׁלַח לְפָנָיו, להתרגל לעשות הרוחניות עיקר</itunes:title>
