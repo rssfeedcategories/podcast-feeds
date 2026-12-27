@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Thu, 24 Dec 2026 21:53:30 +0000</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 21:53:30 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 07:32:28 +0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:32:28 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים שיעור #21 - קפיטל א' חי"א, הוספות - לֹא כֵן הָרְשָׁעִים כִּי אִם כַּמֹּץ אֲשֶׁר תִּדְּפֶנּוּ רוּחַ</title>
+      <itunes:title>תהילים שיעור #21 - קפיטל א' חי"א, הוספות - לֹא כֵן הָרְשָׁעִים כִּי אִם כַּמֹּץ אֲשֶׁר תִּדְּפֶנּוּ רוּחַ</itunes:title>
+      <pubDate>Sun, 27 Dec 2026 07:21:00 +0000</pubDate>
+      <guid isPermaLink="false">b4ab421b-332f-410b-b698-675d65bb8dbe</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--21-4</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__21_-_____-_________.mp3?dest-id=468609" length="11192635" type="audio/mpeg" />
+      <itunes:duration>11:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/9/2/7/5/9275d2e5c24ee90ee55e3c100dce7605/__21_-_____-_________.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44230792</ns1:item-id>
+      <ns1:last-updated>2026-12-27T07:24:23Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים שיעור #20 - קפיטל א' ח"י, הוספות - שָׁתוּל עַל פַּלְגֵי מָיִם</title>
       <itunes:title>תהילים שיעור #20 - קפיטל א' ח"י, הוספות - שָׁתוּל עַל פַּלְגֵי מָיִם</itunes:title>
