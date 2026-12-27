@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - Daily Shiur - שיעור יומי</title>
-    <pubDate>Sun, 27 Dec 2026 07:32:28 +0000</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 07:32:28 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 10:02:00 +0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:02:00 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>השתדלות הנכונה בחיפוש אחרי רב [ובשידוכים]</title>
+      <itunes:title>השתדלות הנכונה בחיפוש אחרי רב [ובשידוכים]</itunes:title>
+      <pubDate>Sun, 27 Dec 2026 09:53:00 +0000</pubDate>
+      <guid isPermaLink="false">7c90347a-85e9-4b60-9529-699867b3e49f</guid>
+      <link>https://lomdotchasidut.libsyn.com/6526eif7ovja</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-______333.mp3?dest-id=468609" length="18118204" type="audio/mpeg" />
+      <itunes:duration>50:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/5/d/e/1/5de12d5a2a0b348527a2322813b393ee/_____-______333.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44230942</ns1:item-id>
+      <ns1:last-updated>2026-12-27T09:58:55Z</ns1:last-updated>
+    </item>
     <item>
       <title>מסכת שבת דף ב'</title>
       <itunes:title>מסכת שבת דף ב'</itunes:title>
