@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - Daily Shiur - שיעור יומי</title>
-    <pubDate>Mon, 28 Dec 2026 10:31:45 +0000</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 10:31:45 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 11:19:44 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:19:44 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>בהירות באמונה במשנת הבני יששכר זיע"א</title>
+      <itunes:title>בהירות באמונה במשנת הבני יששכר זיע"א</itunes:title>
+      <pubDate>Mon, 28 Dec 2026 10:17:00 +0000</pubDate>
+      <guid isPermaLink="false">dc0427b1-668b-49ed-becc-76a16da3e6a4</guid>
+      <link>https://lomdotchasidut.libsyn.com/k89pzdh89str</link>
+      <description>&lt;p&gt;יום ב' פרשת שמות תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לע"נ &lt;/p&gt; &lt;p&gt;הרה"ח ר' &lt;strong&gt;שלמה&lt;/strong&gt; ב"ר &lt;strong&gt;פנחס&lt;/strong&gt; &lt;strong&gt;נתן&lt;/strong&gt; ז"ל&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ב' פרשת שמות תשפ"ז&lt;/p&gt; &lt;p&gt;נלמד לע"נ &lt;/p&gt; &lt;p&gt;הרה"ח ר' שלמה ב"ר פנחס נתן ז"ל&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/090_____-______.mp3?dest-id=468609" length="14191089" type="audio/mpeg" />
+      <itunes:duration>47:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/f/8/f/4f8f5bc5076a0338e55e3c100dce7605/090_____-______.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44241047</ns1:item-id>
+      <ns1:last-updated>2026-12-28T10:23:43Z</ns1:last-updated>
+    </item>
     <item>
       <title>השתדלות הנכונה בחיפוש אחרי רב [ובשידוכים]</title>
       <itunes:title>השתדלות הנכונה בחיפוש אחרי רב [ובשידוכים]</itunes:title>
