@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - דף היומי</title>
-    <pubDate>Mon, 28 Dec 2026 11:19:44 +0000</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 11:19:44 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 17:22:57 +0000</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:22:57 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>מסכת שבת דף ד' ח"ב</title>
+      <itunes:title>מסכת שבת דף ד' ח"ב</itunes:title>
+      <pubDate>Tue, 29 Dec 2026 17:15:00 +0000</pubDate>
+      <guid isPermaLink="false">58598cf0-654c-4c0b-9370-44c47eca111a</guid>
+      <link>https://lomdotchasidut.libsyn.com/ip71rykopi72</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/06_____.mp3?dest-id=468609" length="14315734" type="audio/mpeg" />
+      <itunes:duration>47:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/4/b/d/e/4bde06e7b50c0e7127a2322813b393ee/06_____.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44254962</ns1:item-id>
+      <ns1:last-updated>2026-12-29T17:15:51Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>מסכת שבת דף ד' ח"א</title>
+      <itunes:title>מסכת שבת דף ד' ח"א</itunes:title>
+      <pubDate>Tue, 29 Dec 2026 17:13:00 +0000</pubDate>
+      <guid isPermaLink="false">6ab95b00-124b-487d-b93a-c4b1aa61f29b</guid>
+      <link>https://lomdotchasidut.libsyn.com/5h9vagipo1i3</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/05_______1.mp3?dest-id=468609" length="14189623" type="audio/mpeg" />
+      <itunes:duration>58:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/9/f/2/e/9f2e113f1b69655627a2322813b393ee/05_______1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44254942</ns1:item-id>
+      <ns1:last-updated>2026-12-29T17:14:29Z</ns1:last-updated>
+    </item>
     <item>
       <title>מסכת שבת דף ג' ח"ב</title>
       <itunes:title>מסכת שבת דף ג' ח"ב</itunes:title>
