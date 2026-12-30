@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - חובת הלבבות</title>
-    <pubDate>Mon, 28 Dec 2026 11:19:44 +0000</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 11:19:44 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 17:22:57 +0000</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:22:57 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>חובות הלבבות שער הביטחון שיעור #359 - פרשת ואהבת לפני פרשת והיה אם שמוע</title>
+      <itunes:title>חובות הלבבות שער הביטחון שיעור #359 - פרשת ואהבת לפני פרשת והיה אם שמוע</itunes:title>
+      <pubDate>Tue, 29 Dec 2026 11:07:00 +0000</pubDate>
+      <guid isPermaLink="false">f249e88e-e18b-4b5c-b525-c2ecd54e5592</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--359-2</link>
+      <description>&lt;p&gt;יום ג' פרשת וארא תשפ"ז&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;יום ג' פרשת וארא תשפ"ז&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_____-_____360_-___-_____.mp3?dest-id=468609" length="21399003" type="audio/mpeg" />
+      <itunes:duration>59:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/a/6/5/d/a65dc45a1ed3bdaf27a2322813b393ee/_____-_____360_-___-_____.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44252937</ns1:item-id>
+      <ns1:last-updated>2026-12-29T11:17:02Z</ns1:last-updated>
+    </item>
     <item>
       <title>חובות הלבבות שער הביטחון שיעור #359 - פרשת ואהבת לפני פרשת והיה אם שמוע</title>
       <itunes:title>חובות הלבבות שער הביטחון שיעור #359 - פרשת ואהבת לפני פרשת והיה אם שמוע</itunes:title>

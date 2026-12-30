@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - תהילים</title>
-    <pubDate>Tue, 29 Dec 2026 13:34:50 +0000</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 13:34:50 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 17:22:57 +0000</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:22:57 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>תהילים שיעור #22 - קפיטל ב' ח"ב, יִתְיַצְּבוּ מַלְכֵי אֶרֶץ וְרוֹזְנִים נוֹסְדוּ יָחַד</title>
+      <itunes:title>תהילים שיעור #22 - קפיטל ב' ח"ב, יִתְיַצְּבוּ מַלְכֵי אֶרֶץ וְרוֹזְנִים נוֹסְדוּ יָחַד</itunes:title>
+      <pubDate>Tue, 29 Dec 2026 17:09:00 +0000</pubDate>
+      <guid isPermaLink="false">c3611a18-01f6-4fb8-9395-c207a2e86884</guid>
+      <link>https://lomdotchasidut.libsyn.com/episode--22-5</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/__23_-__________111.mp3?dest-id=468609" length="9801249" type="audio/mpeg" />
+      <itunes:duration>10:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/3/4/3/8/3438fb1b97357630e55e3c100dce7605/__23_-__________111.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44254892</ns1:item-id>
+      <ns1:last-updated>2026-12-29T17:10:31Z</ns1:last-updated>
+    </item>
     <item>
       <title>תהילים שיעור #22 - קפיטל ב' ח"ב, יִתְיַצְּבוּ מַלְכֵי אֶרֶץ וְרוֹזְנִים נוֹסְדוּ יָחַד</title>
       <itunes:title>תהילים שיעור #22 - קפיטל ב' ח"ב, יִתְיַצְּבוּ מַלְכֵי אֶרֶץ וְרוֹזְנִים נוֹסְדוּ יָחַד</itunes:title>
