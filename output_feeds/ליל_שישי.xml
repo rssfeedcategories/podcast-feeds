@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ליל שישי</title>
-    <pubDate>Thu, 31 Dec 2026 09:51:33 +0000</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 09:51:33 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 18:16:05 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:16:05 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,42 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>כאפן פעטש כדי צו העלפן א צווייטע איד</title>
+      <itunes:title>כאפן פעטש כדי צו העלפן א צווייטע איד</itunes:title>
+      <pubDate>Thu, 31 Dec 2026 18:03:00 +0000</pubDate>
+      <guid isPermaLink="false">701d1a64-ef96-4a43-8d7b-6b4012c3279c</guid>
+      <link>https://lomdotchasidut.libsyn.com/ig6h9wj2z4rm</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-_________3323.mp3?dest-id=468609" length="3798133" type="audio/mpeg" />
+      <itunes:duration>12:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/9/c/b/7/9cb732f371eda46827a2322813b393ee/_______-_________3323.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44277517</ns1:item-id>
+      <ns1:last-updated>2026-12-31T18:09:27Z</ns1:last-updated>
+    </item>
+    <item>
+      <title>כח העיניים וראיה של האדם</title>
+      <itunes:title>כח העיניים וראיה של האדם</itunes:title>
+      <pubDate>Thu, 31 Dec 2026 18:02:00 +0000</pubDate>
+      <guid isPermaLink="false">a2138214-09ca-44e4-bc0b-6e72e5fcefd3</guid>
+      <link>https://lomdotchasidut.libsyn.com/ivuypwr7ogzp</link>
+      <description>&lt;p&gt;ליל שישי פרשת שמות תשפ"ז - חלק ב&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;ליל שישי פרשת שמות תשפ"ז - חלק ב&lt;/p&gt;</content:encoded>
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/_______-______47744.mp3?dest-id=468609" length="8894492" type="audio/mpeg" />
+      <itunes:duration>29:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/6/7/1/4/671446f6900c798827a2322813b393ee/_______-______47744.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44277472</ns1:item-id>
+      <ns1:last-updated>2026-12-31T18:02:59Z</ns1:last-updated>
+    </item>
     <item>
       <title>'מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ' להודות לה' גם כאשר לא רואים את הטוב</title>
       <itunes:title>'מֵאָשֵׁר שְׁמֵנָה לַחְמוֹ' להודות לה' גם כאשר לא רואים את הטוב</itunes:title>
