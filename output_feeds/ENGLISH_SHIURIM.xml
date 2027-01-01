@@ -3,8 +3,8 @@
   <channel>
     <atom:link href="https://rss.libsyn.com/shows/93012/destinations/468609.xml" rel="self" type="application/rss+xml" />
     <title>Havineini - הבינני - ENGLISH SHIURIM</title>
-    <pubDate>Thu, 31 Dec 2026 09:51:33 +0000</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 09:51:33 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 18:16:05 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:16:05 +0000</lastBuildDate>
     <generator>Libsyn RSSgen 1.0</generator>
     <ns1:show-id>93012</ns1:show-id>
     <ns1:last-updated>2026-01-16T15:13:44Z</ns1:last-updated>
@@ -33,6 +33,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:keywords />
     <podcast:locked owner="info@machonhavineini.com">no</podcast:locked>
+    <item>
+      <title>Reward and Punishment - Both Come To Move You Forward. Never to Push You Back</title>
+      <itunes:title>Reward and Punishment - Both Come To Move You Forward. Never to Push You Back</itunes:title>
+      <pubDate>Thu, 31 Dec 2026 10:03:00 +0000</pubDate>
+      <guid isPermaLink="false">5b305999-1541-43f5-a29a-306d1c767386</guid>
+      <link>https://lomdotchasidut.libsyn.com/reward-and-punishment-both-come-to-move-you-forward-never-to-push-you-back</link>
+      <description />
+      <content:encoded />
+      <enclosure url="https://traffic.libsyn.com/clean/secure/lomdotchasidut/168_-_Reward_and_Punishment_-_Both_Come_To_Move_You_Forward._Never_to_Push_You_Back_-___.mp3?dest-id=468609" length="14840469" type="audio/mpeg" />
+      <itunes:duration>40:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:keywords />
+      <itunes:image href="https://static.libsyn.com/p/assets/a/c/b/0/acb0f8827590d5a1e55e3c100dce7605/168_-_Reward_and_Punishment_-_Both_Come_To_Move_You_Forward._Never_to_Push_You_Back_-___.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>הרב שמעון שפיצר</itunes:author>
+      <ns1:item-id>44274722</ns1:item-id>
+      <ns1:last-updated>2026-12-31T10:08:10Z</ns1:last-updated>
+    </item>
     <item>
       <title>Reward and Punishment Part 2 - There's Always a Bigger Picture</title>
       <itunes:title>Reward and Punishment Part 2 - There's Always a Bigger Picture</itunes:title>
